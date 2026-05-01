@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.gobuild/
+.gomodcache/
+
+*.iml
+
+android-companion/.gradle/
+android-companion/.kotlin/
+android-companion/.gobuild/
+android-companion/.gomodcache/
+android-companion/local.properties
+android-companion/**/build/
